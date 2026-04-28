@@ -1,3 +1,6 @@
+//Nome: Marcos Schuart Nobre de Lima Palhares
+//Matrícula: 1261931350
+
 public class Exercicio04 {
     
     public static int contarPares(int[] numeros) {
